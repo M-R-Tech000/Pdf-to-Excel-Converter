@@ -26,3 +26,5 @@ def extract_pdf_to_excel(pdf_path, output_excel):
 if __name__ == "__main__":
     extract_pdf_to_excel("data.pdf", "extracted_data.xlsx")
 
+
+
