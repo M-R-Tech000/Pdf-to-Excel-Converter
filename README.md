@@ -15,4 +15,4 @@ A professional Python tool that automates the process of extracting tabular data
 ## 📦 Installation
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/YourUsername/pdf-to-excel-extractor.git](https://github.com/YourUsername/pdf-to-excel-extractor.git)
+   git clone [https://github.com/M-R-Tech000/pdf-to-excel-extractor.git]
